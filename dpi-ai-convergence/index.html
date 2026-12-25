@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPI–AI agenda-setting network</title>
+<meta name="claude:search" content="An interactive network map of the actors who shaped the agenda linking digital public infrastructure and artificial intelligence between 2022 and 2026. It opens with an animated stack of layers: the rails of digital government (identity, payments, data exchange) at the base and the layers of AI orchestrated on top, with a wave of light climbing the stack. Readers select an actor or a tie to see its connections and the policy documents behind it, and filter ties by type. Drawn like a transit schematic on pale lilac paper with soft drifting gradients and continuous pulses along the rails, in deep violet, frontier purple, and lilac.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light;--paper:#F3F1F8;--sheet:#FCFBFE;--ink:#1D1530;--sub:#5E5770;--rule:#D9D3E8;--gov:#3B1E87;--ai:#B9A2F5;--frontier:#6E3CF0;--grey:#7A7390}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(900px 520px at 8% -8%,rgba(185,162,245,.45),transparent 70%),radial-gradient(800px 600px at 96% 4%,rgba(110,60,240,.22),transparent 70%),radial-gradient(700px 500px at 50% 110%,rgba(185,162,245,.25),transparent 70%),var(--paper);background-size:140% 140%;background-attachment:fixed;color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2{line-height:1.1;margin:0;font-family:Newsreader,"Iowan Old Style",Georgia,serif;font-weight:600;font-optical-sizing:auto;letter-spacing:-.01em}
+a{color:var(--gov);text-underline-offset:3px}
+button,input{font:inherit}
+.x{}:focus-visible{outline:3px solid var(--frontier);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){body{animation:drift 24s ease-in-out infinite alternate}}
+@keyframes drift{from{background-position:0% 0%}to{background-position:100% 60%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{max-width:1400px;margin:0 auto;padding:36px 20px 0}
+header h1{font-size:clamp(38px,5.8vw,72px);max-width:15ch;letter-spacing:-.02em;line-height:1;padding-bottom:.06em;background:linear-gradient(100deg,#1D1530 10%,#3B1E87 45%,#6E3CF0 80%,#9C7BF2);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--sub);max-width:64ch;margin:12px 0 0;font-size:17px}
+.rails{margin-top:26px;border-top:0;border-bottom:1px solid var(--rule);padding:6px 0 4px;position:relative}
+#hero{display:block;width:100%;height:auto}
+#hero text{font-family:"Public Sans",sans-serif}
+.rl{font:600 13px "Public Sans";fill:var(--gov)}
+.bl{font:600 13px "Public Sans";fill:var(--ink)}
+.cap{font:500 12px "Public Sans";fill:var(--sub)}
+.replay{position:absolute;right:0;top:8px;min-height:44px;padding:0 14px;border:1px solid var(--ink);background:var(--sheet);color:var(--ink);cursor:pointer;border-radius:2px}
+.replay:hover{background:var(--ink);color:var(--sheet)}
+.bar{max-width:1400px;margin:0 auto;padding:18px 20px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border-radius:2px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--ink)}
+.chip[aria-pressed=false]{color:var(--sub);background:transparent}
+.chip[aria-pressed=false] i{opacity:.35}
+.chip i{width:28px;height:0;border-top:3px solid var(--ink);display:inline-block}
+.chip i.fr{border-top:3px dashed var(--frontier)}.chip i.pa{border-top:2px solid var(--grey)}.chip i.fu{border-top:2px dashed var(--grey)}.chip i.co{border-top:3px dotted var(--gov)}
+#q{min-height:44px;font-size:16px;padding:0 14px;border-radius:2px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);margin-left:auto;width:min(260px,100%)}
+.rails::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#3B1E87,#6E3CF0,#B9A2F5,#6E3CF0,#3B1E87);background-size:200% 100%}
+@media (prefers-reduced-motion:no-preference){.rails::before{animation:sheen 6s linear infinite}}
+@keyframes sheen{to{background-position:-200% 0}}
+.map,aside{background:rgba(252,251,254,.82);backdrop-filter:blur(8px)}
+</style>
+<header>
+<h1>Who shapes the DPI–AI agenda</h1>
+<p>States chair the arenas; multilateral organizations broker knowledge; technical networks and funders write and finance the architecture. Select an actor or a tie to see the documents behind it.</p>
+<div class="rails">
+<svg id="hero" viewBox="0 0 1360 400" role="img" aria-label="Diagram: a stack of layers. The rails of digital government, digital identity, payments, and data exchange, sit at the base; the layers of AI, compute, data, models, and applications, are built on top of them"></svg>
+<button class="replay" id="replay" type="button">Replay</button>
+</div>
+</header>
+<div class="bar" role="toolbar" aria-label="Filter ties">
+<button class="chip" data-t="pres" aria-pressed="true"><i></i>Presidency, proposal, or host</button>
+<button class="chip" data-t="frame" aria-pressed="true"><i class="fr"></i>Frame taken up</button>
+<button class="chip" data-t="part" aria-pressed="true"><i class="pa"></i>Partnership or convening</button>
+<button class="chip" data-t="fund" aria-pressed="true"><i class="fu"></i>Funding</button>
+<button class="chip" data-t="coop" aria-pressed="true"><i class="co"></i>Troika or bilateral</button>
+<input id="q" type="search" placeholder="Find an actor" aria-label="Find an actor">
+</div>
+
+<style>
+main{max-width:1400px;margin:0 auto;padding:0 20px 48px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
+.map{background:var(--sheet);border:1px solid var(--rule);overflow-x:auto}
+#net{display:block;width:100%;min-width:900px;height:auto}
+.node{cursor:pointer}
+.node rect{transition:stroke-width .15s}
+.node:hover rect,.node.on rect{stroke:var(--ink);stroke-width:2.6}
+.name{font:600 14px "Public Sans",sans-serif;fill:var(--ink)}.det{font:400 11px "Public Sans",sans-serif;fill:var(--sub)}
+.study .name{fill:#fff}.study .det{fill:#DCD2FA}
+.edge{fill:none;transition:opacity .2s}
+.hit{fill:none;stroke:transparent;stroke-width:14;cursor:pointer}
+.flow{fill:none;stroke:var(--frontier);stroke-width:3.4;stroke-dasharray:3 16;stroke-linecap:round;animation:flow 1.2s linear infinite;filter:drop-shadow(0 0 3px rgba(110,60,240,.5));pointer-events:none}
+.amb{fill:none;stroke:#B9A2F5;stroke-width:2.4;stroke-dasharray:2 22;stroke-linecap:round;pointer-events:none}
+@media (prefers-reduced-motion:no-preference){.amb{animation:flow 2.4s linear infinite}}
+.dim{opacity:.13}
+.off{display:none}
+.lab{font:600 12px "Public Sans",sans-serif;fill:var(--sub)}
+@keyframes flow{to{stroke-dashoffset:-38}}
+aside{position:sticky;top:16px;background:var(--sheet);border:1px solid var(--rule);border-top:4px solid var(--frontier);padding:20px;max-height:calc(100vh - 32px);overflow:auto}
+aside h2{font-size:30px;margin-bottom:6px;font-weight:500}
+.kind{color:var(--sub);font-size:14px;margin:0 0 14px}
+.tie{border-top:1px solid var(--rule);padding:12px 0}
+.tie b{display:block;font:600 18px/1.3 Newsreader,Georgia,serif}
+.tie span{display:block;color:var(--sub);font-size:14px}
+.tie .ev{color:var(--ink);font-size:14px;margin-top:4px}
+.tie .todo{color:var(--sub);font-style:italic}
+.tie button{all:unset;cursor:pointer;color:var(--gov);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tie button.x{}:focus-visible{outline:3px solid var(--frontier)}
+.stats{display:flex;gap:22px;margin:14px 0;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.stats b{display:block;font:500 34px/1.1 Newsreader,Georgia,serif;color:var(--ink)}
+.stats span{font-size:13px;color:var(--sub)}
+.note{font-size:13px;color:var(--sub);margin-top:16px}
+aside .chip{border-color:var(--ink)}
+</style>
+<main>
+<div class="map"><svg id="net" role="img" aria-label="Network map of the DPI–AI agenda: 33 actors in six layers and the ties among them"></svg></div>
+<aside id="panel" aria-live="polite">
+<h2>The network</h2>
+<p class="kind">DPI–AI agenda-setting network, 2022–26</p>
+<div class="stats"><div><b>33</b><span>actors</span></div><div><b id="nties">31</b><span>ties shown</span></div><div><b>6</b><span>layers</span></div></div>
+<p>An actor enters the map only if a document in the corpus shows it convening or presiding over an arena, proposing a text within one, formulating a frame or instrument that another arena took up, or funding that work.</p>
+<p>Hover to trace an actor's ties. Select one to read the evidence and open the documents.</p>
+<p class="note">Each tie lists the corpus documents that support it, with links to the sources. Data, coding, and replication code: <a href="https://github.com/marianabeselga/dpi-ai-convergence" target="_blank" rel="noopener">github.com/marianabeselga/dpi-ai-convergence</a>.</p>
+</aside>
+</main>
+
+<script>
+{
+const N={"IND": [1, 0, "India", "G20 2023 · Delhi 2026", "study"], "IDN": [1, 1, "Indonesia", "G20 2022 · ASEAN", "study"], "BRA": [1, 2, "Brazil", "G20 2024 · BRICS 2025", "study"], "ZAF": [1, 3, "South Africa", "G20 2025", "study"], "CHN": [1, 4, "China", "A/RES/78/311", "gov"], "USA": [1, 5, "United States", "A/RES/78/265", "gov"], "EU": [1, 6, "European Union", "Global Gateway", "gov"], "SUM": [2, 0, "AI summits", "Paris 2025 · Delhi 2026", "arena"], "G20": [2, 1, "G20", "DEWG and AI Task Force", "arena"], "BRX": [2, 2, "BRICS", "Declaration 2025", "arena"], "G7": [2, 3, "G7", "AI Hub, 2024", "arena"], "DPS": [2, 4, "Global DPI Summit", "Cairo · Cape Town", "arena"], "UNGA": [2, 5, "UN General Assembly", "Resolutions, GDC", "arena"], "HAM": [2, 6, "Hamburg Conference", "Declaration 2025", "arena"], "FRA": [3, 0, "France", "Paris 2025", "gov"], "WAI": [3, 2, "WAICO", "BR, ID, ZA; not India", "arena"], "ITA": [3, 3, "Italy", "G7 2024", "gov"], "EST": [3, 4, "Estonia", "GovStack", "gov"], "SGP": [3, 5, "Singapore", "Digital FOSS", "gov"], "DEU": [3, 6, "Germany", "BMZ", "gov"], "UNDP": [4, 1, "UNDP", "G20 knowledge partner", "know"], "WB": [4, 3, "World Bank", "WDR 2026, @A Billion", "know"], "UNS": [4, 5, "UN (SG, ODET)", "A/80/817, safeguards", "know"], "SP": [4, 6, "Scientific Panel", "UN, 2026", "know"], "PAI": [5, 0, "Public AI", "Mozilla and others", "know"], "DPGA": [5, 1, "DPGA", "DPG Standard", "know"], "INN": [5, 2, "Indian network", "CDPI, People+ai", "know"], "AGS": [5, 3.5, "Agentic State", "Vision paper", "know"], "UNU": [5, 5, "UNU Macau", "AI systems as DPGs", "know"], "CAI": [6, 0, "Current AI", "Launched in Paris", "fund"], "GAT": [6, 1, "Gates Foundation", "US$1bn for AI", "fund"], "OMI": [6, 2, "Omidyar Network", "DPGA roadmap", "fund"], "ADB": [6, 5, "Asian Development Bank", "Commissioned UNU", "fund"]};
+const E=[["IND", "SUM", "pres", "Co-chaired the Paris AI Action Summit and hosted the New Delhi AI Impact Summit", [{"t": "M31: Statement on Inclusive and Sustainable AI for People and the Planet + Public Interest AI Platform (2025)", "u": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet"}, {"t": "M32: AI Impact Summit Declaration (New Delhi) (2026)", "u": "https://www.mea.gov.in/bilateral-documents.htm?dtl/40809/AI_Impact_Summit_Declaration_New_Delhi_February_18__19_2026"}, {"t": "M33: Charter for the Democratic Diffusion of AI; Trusted AI Commons; Global AI Impact Commons (2026)", "u": "https://impact.indiaai.gov.in/outcome-resources"}]], ["IND", "G20", "pres", "2023 presidency: G20 Framework for Systems of DPI and New Delhi Leaders’ Declaration", [{"t": "M02: G20 Framework for Systems of Digital Public Infrastructure (Annex 1 to the Outcome Document, Bengaluru) (2023)", "u": "https://g20.utoronto.ca/2023/230819-digital.html"}, {"t": "M03: G20 New Delhi Leaders' Declaration (section on Technological Transformation and DPI) (2023)", "u": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/g20-published-new-delhi-leaders-declaration-2023-09-14_en"}]], ["IDN", "G20", "pres", "2022 presidency brought digital connectivity and digital identity into the agenda", [{"t": "M01: G20 Digital Economy Ministers' Meeting — Chair's Summary (\"Bali Package\") (2022)", "u": "https://g20.utoronto.ca/2022/220921-digital-chair-summary-and-letter.html"}, {"t": "G05: Indonesia's position on DPI at the G20 in 2023 (\"flexible approach\") (2023)", "u": "https://en.tempo.co/amp/1762234/indonesia-employs-flexible-approach-to-support-g20-digitalization-agendas"}]], ["BRA", "G20", "pres", "2024 presidency: Maceió Ministerial Declaration", [{"t": "M04: G20 Maceió Ministerial Declaration on Digital Inclusion for All (2024)", "u": "https://g20.utoronto.ca/2024/240913-digital-ministerial-declaration.html"}]], ["BRA", "BRX", "pres", "Chairship: BRICS Leaders’ Statement on the Global Governance of AI", [{"t": "M30: BRICS Leaders' Statement on the Global Governance of AI (2025)", "u": "https://brics.br/en/documents/presidency-documents/250706_brics_ggai_declarationfinal.pdf/@@download/file"}]], ["ZAF", "G20", "pres", "2025 presidency: DEWG, AI Task Force, and Johannesburg Leaders’ Declaration", [{"t": "M05: G20 DEWG Issue Note — priorities and deliverables (2025)", "u": "https://intgovforum.org/sites/default/files/webform/igf_2025_open_forums_submission/297101/Issue-Note_Digital-Economy-WG-1.pdf"}, {"t": "M06: Digital Economy Working Group — Chair's Statement (Cape Town) (2025)", "u": "https://g20.utoronto.ca/2025/250929-digital.html"}, {"t": "M07: Task Force on AI, Data Governance and Innovation for Sustainable Development — Chair's Statement (2025)", "u": "https://g20.utoronto.ca/2025/250930-ai-taskforce.html"}, {"t": "M08: G20 South Africa Summit: Leaders' Declaration (Johannesburg) (2025)", "u": "https://g20.org/wp-content/uploads/2025/11/2025-G20-Summit-Declaration.pdf"}, {"t": "G04: Speech by Minister Solly Malatsi — 2nd meeting of the DEWG and the AI Task Force (2025)", "u": "https://www.gov.za/news/speeches/minister-solly-malatsi-second-meeting-digital-economy-working-group-and-task-force-ai"}]], ["CHN", "WAI", "pres", "Led the establishment of WAICO, headquartered in Shanghai", [{"t": "M46: Agreement establishing the World Artificial Intelligence Cooperation Organization (WAICO) (2026)", "u": "https://english.www.gov.cn/news/202607/17/content_WS6a59a226c6d00ca5f9a0c432.html"}, {"t": "G22: Global AI Governance Action Plan (2025)", "u": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html"}]], ["CHN", "UNGA", "pres", "Proposed Resolution 78/311 on AI capacity-building", [{"t": "M37: Enhancing international cooperation on capacity-building of artificial intelligence (A/RES/78/311) (2024)", "u": "https://docs.un.org/en/A/RES/78/311"}]], ["USA", "UNGA", "pres", "Proposed Resolution 78/265 on safe, secure, and trustworthy AI", [{"t": "M36: Seizing the opportunities of safe, secure and trustworthy AI systems for sustainable development (A/RES/78/265) (2024)", "u": "https://docs.un.org/en/A/RES/78/265"}]], ["FRA", "SUM", "pres", "Co-chaired the Paris AI Action Summit", [{"t": "M31: Statement on Inclusive and Sustainable AI for People and the Planet + Public Interest AI Platform (2025)", "u": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet"}, {"t": "M39: The Paris Charter on Artificial Intelligence in the Public Interest (2025)", "u": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/the-paris-charter-on-artificial-intelligence-in-the-public-interest"}]], ["ITA", "G7", "pres", "Proposed the AI Hub for Sustainable Development, co-designed with UNDP", [{"t": "M16: AI Hub for Sustainable Development — co-design report (2024) and launch (2025) (2024)", "u": "https://www.undp.org/sites/g/files/zskgke326/files/2024-07/ai_hub_report_digital.pdf"}, {"t": "M44: Compute Unlocked: Voices from Africa's AI Infrastructure Frontier (2026)", "u": "https://cdn.prod.website-files.com/66e31d90ea60e260f5ea025f/6a3240ae719193fd6c92a41f_Compute%20Stories_A4_Landscape_new_1_compressed.pdf"}]], ["SGP", "UNGA", "part", "Convenes Digital FOSS; launched the AI Playbook for Small States with Rwanda at the UN Summit of the Future", [{"t": "G13: AI Playbook for Small States (2024)", "u": "https://www.imda.gov.sg/about-imda/international-relations/digital-forum-of-small-states"}]], ["DEU", "HAM", "pres", "Hamburg Declaration on Responsible AI for the SDGs (BMZ)", [{"t": "M43: Hamburg Declaration on Responsible AI for the SDGs (2025)", "u": "https://www.bmz-digital.global/wp-content/uploads/2025/06/250603_Hamburg_Declaration.pdf"}]], ["PAI", "SUM", "frame", "The Public AI frame entered the Paris texts, including the Paris Charter", [{"t": "T09: Public AI: Making AI Work for Everyone, By Everyone (2024)", "u": "https://assets.mofoprod.net/network/documents/Public_AI_Mozilla.pdf"}, {"t": "T10: Public AI: Infrastructure for the Common Good (2024)", "u": "https://publicknowledge.org/wp-content/uploads/2024/10/2024-Public-AI-White-Paper.pdf"}, {"t": "M31: Statement on Inclusive and Sustainable AI for People and the Planet + Public Interest AI Platform (2025)", "u": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet"}, {"t": "M39: The Paris Charter on Artificial Intelligence in the Public Interest (2025)", "u": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/the-paris-charter-on-artificial-intelligence-in-the-public-interest"}]], ["UNDP", "G20", "part", "G20 knowledge partner; DPI as the backbone for scaling AI", [{"t": "M14: Bridging AI and DPI for Long-term Development (2025)", "u": "https://www.undp.org/digital/blog/bridging-ai-and-dpi-long-term-development"}, {"t": "M15: South Africa sets its ambitious G20 agenda for DPI and AI (2025)", "u": "https://www.undp.org/digital/blog/south-africa-sets-its-ambitious-g20-agenda-digital-public-infrastructure-and-ai"}]], ["UNDP", "DPS", "part", "Co-host of the Global DPI Summit (Cairo 2024, Cape Town 2025)", [{"t": "M24: Global DPI Summit 2025 (Cape Town) and AI-Powered Innovation for Services Program (2025)", "u": "https://www.worldbank.org/en/events/2025/11/04/global-dpi-summit-2025"}, {"t": "M25: Global DPI Summit 2024 (Cairo) — Outcome Statement (2024)", "u": "https://www.undp.org/digital/news/global-dpi-summit-outcome-statement"}]], ["WB", "DPS", "part", "Co-host of the Global DPI Summit 2025", [{"t": "M24: Global DPI Summit 2025 (Cape Town) and AI-Powered Innovation for Services Program (2025)", "u": "https://www.worldbank.org/en/events/2025/11/04/global-dpi-summit-2025"}]], ["WB", "AGS", "part", "Supported the launch of the Agentic State vision paper", [{"t": "T23: The Agentic State: Rethinking Government for the Era of Agentic AI (Vision Paper) (2025)", "u": "https://agenticstate.org/paper.html"}]], ["EST", "AGS", "part", "Estonian digital government leaders co-authored the Agentic State vision paper", [{"t": "T23: The Agentic State: Rethinking Government for the Era of Agentic AI (Vision Paper) (2025)", "u": "https://agenticstate.org/paper.html"}]], ["UNS", "UNGA", "part", "Secretary-General reports on AI capacity-building", [{"t": "M11: Innovative voluntary financing options for AI capacity-building (A/79/966) (2025)", "u": "https://www.un.org/digital-emerging-technologies/sites/www.un.org.digital-emerging-technologies/files/A_79_966-EN.pdf"}, {"t": "M38: Unique challenges faced by developing countries in AI capacity-building (A/80/817) (2026)", "u": "https://docs.un.org/en/A/80/817"}]], ["UNS", "UNU", "part", "UN ODET partnered with UNU Macau and ADB on AI systems as DPGs", [{"t": "M34: AI Systems as Digital Public Goods: Evidence and Recommendations from a Multi-Stakeholder Assessment (2026)", "u": "https://arxiv.org/pdf/2607.03427"}]], ["UNS", "DPS", "part", "UN ODET co-hosted the Global DPI Summit 2025", [{"t": "M24: Global DPI Summit 2025 (Cape Town) and AI-Powered Innovation for Services Program (2025)", "u": "https://www.worldbank.org/en/events/2025/11/04/global-dpi-summit-2025"}]], ["SP", "UNGA", "part", "Independent International Scientific Panel on AI, created by the General Assembly", [{"t": "M45: AI Capacity-Building (Thematic Brief 2) (2026)", "u": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-11/Thematic%20Brief_AI%20Capacity-Building_22%20Nov%202026.pdf"}, {"t": "M12: Resolution A/RES/79/325 — Independent International Scientific Panel on AI and Global Dialogue on AI Governance (2025)", "u": "https://www.un.org/pga/wp-content/uploads/sites/110/2025/12/A_RES_79_325-EN.pdf"}]], ["CAI", "SUM", "part", "Launched at the Paris AI Action Summit with US$400 million", [{"t": "T18: Current AI — launch and mandate (2025)", "u": "https://macfound.org/media/article_pdfs/current-ai-press-release_02_11_25.pdf"}]], ["DPGA", "UNU", "part", "AI systems assessed against the DPG Standard", [{"t": "M34: AI Systems as Digital Public Goods: Evidence and Recommendations from a Multi-Stakeholder Assessment (2026)", "u": "https://arxiv.org/pdf/2607.03427"}, {"t": "T02: Update of the DPG Standard for AI systems and recommendations of the DPGA/UNICEF Community of Practice (2025)", "u": "https://www.digitalpublicgoods.net/blog/ai-systems-as-dpgs"}]], ["GAT", "CAI", "part", "Joint commitment “Ensuring AI speaks everyone’s language”, with Current AI among partners", [{"t": "P03: Ensuring AI speaks everyone's language: A joint commitment (2026)", "u": "https://www.gatesfoundation.org/ideas/progress/ai-for-good/language-commitment"}]], ["OMI", "DPGA", "part", "Commitments in the DPGA roadmap: public AI, open datasets, and an international fund for public AI", [{"t": "P05: Commitments in the DPGA roadmap (public AI, open datasets, international fund for public AI)", "u": "https://digitalpublicgoods.net/roadmap/9bb75060-33c3-4106-a563-2f0bdc1a733c"}]], ["ADB", "UNU", "fund", "Commissioned the UNU assessment of AI systems as DPGs", [{"t": "M34: AI Systems as Digital Public Goods: Evidence and Recommendations from a Multi-Stakeholder Assessment (2026)", "u": "https://arxiv.org/pdf/2607.03427"}]], ["IND", "BRA", "coop", "G20 Troika Declaration on DPI, AI and Data for Governance; Brazil–India Digital Partnership", [{"t": "G21: Declaration on Digital Public Infrastructure, AI and Data for Governance — Joint Communiqué by the G20 Troika (2024)", "u": "https://www.mea.gov.in/bilateral-documents?dtl/38551/Declaration+on+Digital+Public+Infrastructure+AI+and+Data+for+Governance++Joint+Communiqu233+by+the+G20+Troika+India+Brazil+and+South+Africa+endorsed+by+several+G20+countries+guest+countries+and+international+organizations"}, {"t": "G08: Declaração Conjunta — Parceria Digital Brasil-Índia para o Futuro [Joint Declaration — Brazil–India Digital Partnership for the Future] (2026)", "u": "https://www.in.gov.br/web/dou/-/parceria-digital-brasil-india-para-o-futuro-de-21-de-fevereiro-de-2026-697111734"}]], ["BRA", "ZAF", "coop", "G20 Troika Declaration on DPI, AI and Data for Governance", [{"t": "G21: Declaration on Digital Public Infrastructure, AI and Data for Governance — Joint Communiqué by the G20 Troika (2024)", "u": "https://www.mea.gov.in/bilateral-documents?dtl/38551/Declaration+on+Digital+Public+Infrastructure+AI+and+Data+for+Governance++Joint+Communiqu233+by+the+G20+Troika+India+Brazil+and+South+Africa+endorsed+by+several+G20+countries+guest+countries+and+international+organizations"}]], ["IND", "EU", "coop", "EU Tech Business Offer embeds DPI in engagements with India; EU–India TTC", [{"t": "G01: Joint Communication: An International Digital Strategy for the European Union (JOIN(2025) 140) (2025)", "u": "https://digital-strategy.ec.europa.eu/en/library/joint-communication-international-digital-strategy-eu"}, {"t": "G17: An International Digital Strategy for the European Union: Taking Stock One Year On (note 9880/26 to the TTE Council) (2026)", "u": "https://data.consilium.europa.eu/doc/document/ST-9880-2026-INIT/en/pdf"}, {"t": "G18: EU–India Trade and Technology Council (2nd ministerial meeting and Working Group 1) (2025)", "u": "https://digital-strategy.ec.europa.eu/en/policies/asia-pacific"}]]];
+const KIND={study:"Study country (G20 presidency)",gov:"State or the EU",arena:"Arena: forum or summit",know:"Knowledge broker or standard-setter",fund:"Funder"};
+const LAYER=["","States and the EU","Arenas","Other states","Knowledge brokers","Networks","Funders"];
+const TYPE={pres:"Presidency, proposal, or host",frame:"Frame taken up by an arena",part:"Partnership, standard, or convening",fund:"Funding",coop:"Troika or bilateral cooperation"};
+const COL=176,NW=160,NH=60,LEFT=178,TOP=80,STEP=150,W=LEFT+7*COL+20,H=TOP+6*STEP+10;
+const Y=r=>TOP+(r-1)*STEP,X=c=>LEFT+c*COL+COL/2;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const svg=document.getElementById("net");
+svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+
+const inc={};E.forEach(([s,t,k])=>{if(k!=="coop")(inc[t]=inc[t]||[]).push(s)});
+function off(t,s,top){const l=(inc[t]||[]).filter(x=>(N[x][0]<N[t][0])===top).sort((a,b)=>N[a][1]-N[b][1]);if(l.length<2||!l.includes(s))return 0;const sp=Math.min(NW-40,24*(l.length-1));return -sp/2+sp*l.indexOf(s)/(l.length-1)}
+const lanes={};const lane=(y,k)=>{lanes[k]=(lanes[k]||0)+1;return y+(lanes[k]-1)*8};
+function route(s,t){
+ const [rs,cs]=N[s],[rt,ct]=N[t];const sx=X(cs),sb=Y(rs)+NH,st=Y(rs),tx=X(ct),tt=Y(rt),tb=Y(rt)+NH;
+ if(rs===rt){const y=sb+34;return[[sx+30,sb],[sx+30,y],[tx-30,y],[tx-30,tb]]}
+ if(rt>rs){const p=tx+off(t,s,true);
+  if(rt===rs+1){if(Math.abs(sx-tx)<1)return[[p,sb],[p,tt]];const m=lane(sb+16,"d"+rs);return[[sx,sb],[sx,m],[p,m],[p,tt]]}
+  let g=sx<tx?tx-COL/2:tx+COL/2;if(Math.abs(sx-tx)<1)g=tx-COL/2;const a=lane(sb+16,"d"+rs);return[[sx,sb],[sx,a],[g,a],[g,tt-20],[p,tt-20],[p,tt]]}
+ const p=tx+off(t,s,false);const blocked=Object.values(N).some(n=>n[1]===cs&&n[0]>rt&&n[0]<rs);
+ if(!blocked&&Math.abs(sx-tx)<1)return[[p,st],[p,tb]];
+ if(rs===rt+1&&!blocked){const m=(st+tb)/2;return[[sx,st],[sx,m],[p,m],[p,tb]]}
+ let g=tx<=sx?sx-COL/2:sx+COL/2;if(cs===0&&ct===0){lanes.L=(lanes.L||0)+1;g=LEFT-14-10*(lanes.L-1)}
+ const b=lane(tb+20,"u"+rt);return[[sx,st],[sx,st-18],[g,st-18],[g,b],[p,b],[p,tb]]}
+function path(P,r=10){let d=`M${P[0][0]},${P[0][1]}`;for(let i=1;i<P.length-1;i++){const[a,b]=[P[i-1],P[i]],c=P[i+1];const sg=v=>Math.sign(v);const r1=Math.min(r,(a[0]!==b[0]?Math.abs(b[0]-a[0]):Math.abs(b[1]-a[1]))/2,(c[0]!==b[0]?Math.abs(c[0]-b[0]):Math.abs(c[1]-b[1]))/2);d+=` L${b[0]-sg(b[0]-a[0])*r1},${b[1]-sg(b[1]-a[1])*r1} Q${b[0]},${b[1]} ${b[0]+sg(c[0]-b[0])*r1},${b[1]+sg(c[1]-b[1])*r1}`}const z=P[P.length-1];return d+` L${z[0]},${z[1]}`}
+function arc(s,t){const ax=X(N[s][1]),bx=X(N[t][1]),y=Y(1),h=26+Math.abs(bx-ax)*.06;return`M${ax},${y} C${ax},${y-h} ${bx},${y-h} ${bx},${y}`}
+
+const ST={pres:'stroke="#1D1530" stroke-width="2.4" marker-end="url(#aI)"',frame:'stroke="#6E3CF0" stroke-width="2.4" stroke-dasharray="8 5" marker-end="url(#aY)"',part:'stroke="#7A7390" stroke-width="1.6"',fund:'stroke="#7A7390" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#aG)"',coop:'stroke="#3B1E87" stroke-width="2.2" stroke-dasharray="1 6" stroke-linecap="round"'};
+let h=`<defs><linearGradient id="gS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1E87"/><stop offset="1" stop-color="#6E3CF0"/></linearGradient>${["I:#1D1530","Y:#6E3CF0","G:#7A7390"].map(m=>{const[i,c]=m.split(":");return`<marker id="a${i}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="${c}"/></marker>`}).join("")}</defs>`;
+for(let r=1;r<=6;r++)h+=`<text class="lab" x="14" y="${Y(r)+NH/2+4}">${LAYER[r]}</text>`;
+const order={part:0,fund:1,coop:2,frame:3,pres:4};
+const idx=E.map((e,i)=>i).sort((a,b)=>order[E[a][2]]-order[E[b][2]]);
+idx.forEach(i=>{const[s,t,k]=E[i];const d=k==="coop"?arc(s,t):path(route(s,t));h+=`<g class="eg" data-i="${i}" data-t="${k}"><path class="edge" d="${d}" ${ST[k]}/>${k==="frame"?`<path class="amb" d="${d}"/>`:""}<path class="hit" d="${d}"/></g>`});
+Object.entries(N).forEach(([id,[r,c,n,d,k]],j)=>{const x=X(c)-NW/2,y=Y(r);const fill=k==="study"?"url(#gS)":"#FFFFFF";const stroke=k==="study"?"#3B1E87":k==="arena"?"#1D1530":"#C9C0DE";const rx=k==="know"?NH/2:k==="arena"?0:3;const dash=k==="fund"?'stroke-dasharray="5 3"':"";h+=`<g class="node ${k}" data-id="${id}" tabindex="0" role="button" aria-label="${esc(n)}, ${esc(KIND[k])}"><rect x="${x}" y="${y}" width="${NW}" height="${NH}" rx="${rx}" fill="${fill}" stroke="${stroke}" stroke-width="${k==="arena"?2:1.4}" ${dash}/><text class="name" x="${X(c)}" y="${y+26}" text-anchor="middle" style="${n.length>18?"font-size:12.5px":""}">${esc(n)}</text><text class="det" x="${X(c)}" y="${y+44}" text-anchor="middle">${esc(d)}</text></g>`});
+svg.innerHTML=h;
+
+const shown=new Set(Object.keys(TYPE));
+const groups=[...svg.querySelectorAll(".eg")],nodes=[...svg.querySelectorAll(".node")];
+let sel=null;
+function clearFlow(){svg.querySelectorAll(".flow").forEach(f=>f.remove())}
+function focus(ids,edges){nodes.forEach(n=>n.classList.toggle("dim",ids&&!ids.has(n.dataset.id)));groups.forEach(g=>g.classList.toggle("dim",edges&&!edges.has(+g.dataset.i)));clearFlow();if(edges)edges.forEach(i=>{const g=groups.find(x=>+x.dataset.i===i);if(g&&!g.classList.contains("off")){const f=document.createElementNS("http://www.w3.org/2000/svg","path");f.setAttribute("d",g.firstChild.getAttribute("d"));f.setAttribute("class","flow");g.appendChild(f)}})}
+function nb(id){const ids=new Set([id]),es=new Set();E.forEach(([s,t,k],i)=>{if(shown.has(k)&&(s===id||t===id)){ids.add(s);ids.add(t);es.add(i)}});return[ids,es]}
+const panel=document.getElementById("panel");const base=panel.innerHTML;
+const ev=l=>l.length?l.map(x=>x.u?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)).join("<br>"):`<span class="todo">No evidence listed</span>`;
+function showNode(id){const[r,,n,d,k]=N[id];const[ids,es]=nb(id);focus(ids,es);nodes.forEach(x=>x.classList.toggle("on",x.dataset.id===id));
+ const rows=[...es].map(i=>{const[s,t,k2,note,docs]=E[i];const o=s===id?t:s;return`<div class="tie"><b><button data-n="${o}">${esc(N[o][2])}</button></b><span>${esc(TYPE[k2])}${k2==="coop"?"":s===id?" · outgoing":" · incoming"}</span><div class="ev">${esc(note)}</div><div class="ev">${ev(docs)}</div></div>`}).join("");
+ panel.innerHTML=`<h2>${esc(n)}</h2><p class="kind">${esc(KIND[k])} · ${esc(LAYER[r])}<br>${esc(d)}</p>${rows||'<p class="kind">No documented ties shown.</p>'}<p class="note"><button class="chip" id="reset">Show the whole network</button></p>`}
+function showEdge(i){const[s,t,k,note,docs]=E[i];focus(new Set([s,t]),new Set([i]));panel.innerHTML=`<h2>${esc(N[s][2])} ${k==="coop"?"↔":"→"} ${esc(N[t][2])}</h2><p class="kind">${esc(TYPE[k])}</p><div class="tie"><div class="ev">${esc(note)}</div><div class="ev">${ev(docs)}</div></div><p class="note"><button class="chip" id="reset">Show the whole network</button></p>`}
+function reset(){sel=null;focus(null,null);nodes.forEach(x=>x.classList.remove("on"));panel.innerHTML=base;document.getElementById("nties").textContent=groups.filter(g=>!g.classList.contains("off")).length}
+nodes.forEach(n=>{const id=n.dataset.id;n.addEventListener("mouseenter",()=>{if(!sel){const[a,b]=nb(id);focus(a,b)}});n.addEventListener("mouseleave",()=>{if(!sel)focus(null,null)});n.addEventListener("click",()=>{sel=id;showNode(id)});n.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();sel=id;showNode(id)}})});
+groups.forEach(g=>{const i=+g.dataset.i;g.addEventListener("click",()=>{sel="e"+i;showEdge(i)})});
+panel.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="reset")reset();else if(b.dataset.n){sel=b.dataset.n;showNode(b.dataset.n)}});
+document.querySelectorAll(".chip[data-t]").forEach(c=>c.addEventListener("click",()=>{const t=c.dataset.t,on=c.getAttribute("aria-pressed")==="true";c.setAttribute("aria-pressed",String(!on));on?shown.delete(t):shown.add(t);groups.forEach(g=>g.classList.toggle("off",!shown.has(g.dataset.t)));if(sel&&!sel.startsWith("e"))showNode(sel);else reset()}));
+document.getElementById("q").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();if(!q){if(!sel)focus(null,null);return}const hit=Object.keys(N).filter(id=>(N[id][2]+" "+N[id][3]).toLowerCase().includes(q));focus(new Set(hit),new Set())});
+document.getElementById("q").addEventListener("keydown",e=>{if(e.key==="Enter"){const q=e.target.value.trim().toLowerCase();const id=Object.keys(N).find(id=>N[id][2].toLowerCase().includes(q));if(id){sel=id;showNode(id)}}});
+addEventListener("keydown",e=>{if(e.key==="Escape")reset()});
+}
+</script>
+<script>
+{
+const S=document.getElementById("hero");
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Bottom to top: the rails of digital government, then the layers of AI built on them
+const L=[["Digital identity","dpi"],["Payments","dpi"],["Data exchange","dpi"],["Compute","ai"],["Data","ai"],["Models","ai"],["Applications","ai"]];
+const CX=640,W=420,H=112,T=11,BASE=322,GAP=36;
+const cy=i=>BASE-i*GAP;
+function plate(i,[n,k]){const y=cy(i),l=CX-W/2,r=CX+W/2;
+ const top=`${CX},${y-H/2} ${r},${y} ${CX},${y+H/2} ${l},${y}`;
+ const lf=`${l},${y} ${CX},${y+H/2} ${CX},${y+H/2+T} ${l},${y+T}`,rf=`${CX},${y+H/2} ${r},${y} ${r},${y+T} ${CX},${y+H/2+T}`;
+ const g=k==="dpi"?"pD":"pA",sL=k==="dpi"?"#24125A":"#7E5CE0",sR=k==="dpi"?"#2E1873":"#9478EA";
+ return`<g class="pl ${k}" style="--i:${i}"><g class="lift"><polygon points="${lf}" fill="${sL}"/><polygon points="${rf}" fill="${sR}"/><polygon points="${top}" fill="url(#${g})" stroke="rgba(255,255,255,.55)" stroke-width="1"/><polygon class="glow" points="${top}" fill="url(#pG)"/>`+
+ `<line x1="${r}" y1="${y}" x2="${r+70}" y2="${y}" stroke="${k==="dpi"?"#3B1E87":"#9C7BF2"}" stroke-width="1.2"/><circle cx="${r}" cy="${y}" r="3" fill="${k==="dpi"?"#3B1E87":"#6E3CF0"}"/><text class="ll ${k}" x="${r+80}" y="${y+5}">${n}</text></g></g>`}
+function build(){
+ let h=`<defs><linearGradient id="pD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1E87"/><stop offset="1" stop-color="#6E3CF0"/></linearGradient>
+<linearGradient id="pA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4DBFC"/><stop offset="1" stop-color="#A88CF4"/></linearGradient>
+<radialGradient id="pG" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="pB" gradientUnits="userSpaceOnUse" x1="0" y1="${cy(0)}" x2="0" y2="${cy(6)}"><stop offset="0" stop-color="#6E3CF0"/><stop offset="1" stop-color="#B9A2F5"/></linearGradient></defs>`;
+ // brackets naming the two halves of the stack
+ const bx=CX-W/2-40;
+ h+=`<g class="br"><path d="M${bx+10},${cy(0)+8} H${bx} V${cy(2)-8} H${bx+10}" fill="none" stroke="#3B1E87" stroke-width="1.5"/><text class="bt dpi" x="${bx-14}" y="${cy(1)-4}" text-anchor="end">Digital government</text><text class="bs" x="${bx-14}" y="${cy(1)+14}" text-anchor="end">public rails (DPI)</text>
+<path d="M${bx+10},${cy(3)+8} H${bx} V${cy(6)-8} H${bx+10}" fill="none" stroke="#9C7BF2" stroke-width="1.5"/><text class="bt ai" x="${bx-14}" y="${(cy(4)+cy(5))/2-4}" text-anchor="end">AI development</text><text class="bs" x="${bx-14}" y="${(cy(4)+cy(5))/2+14}" text-anchor="end">the AI stack</text></g>`;
+ L.forEach((l,i)=>h+=plate(i,l));
+ // signal buses running up through the stack
+ [-70,0,70].forEach((dx,j)=>{h+=`<line class="bus" x1="${CX+dx}" y1="${cy(0)+(dx?H/2-Math.abs(dx)*H/W:H/2)}" x2="${CX+dx}" y2="${cy(6)}" stroke="url(#pB)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 10" style="--j:${j}"/>`});
+ S.innerHTML=h;
+ if(!reduce){S.classList.remove("go","live");void S.getBBox();S.classList.add("go");clearTimeout(window.__hp);window.__hp=setTimeout(()=>S.classList.add("live"),2600)}
+}
+build();
+const r=document.getElementById("replay");
+if(reduce)r.hidden=true;else r.addEventListener("click",build);
+}
+</script>
+<style>
+#hero .ll{font:600 14px "Public Sans",sans-serif}
+#hero .ll.dpi{fill:#3B1E87}#hero .ll.ai{fill:#5A35C9}
+#hero .bt{font:600 20px Newsreader,Georgia,serif}#hero .bt.dpi{fill:#3B1E87}#hero .bt.ai{fill:#6E3CF0}
+#hero .bs{font:500 12.5px "Public Sans",sans-serif;fill:#5E5770}
+#hero .glow{opacity:0}
+#hero .pl,#hero .lift{transform-box:view-box}
+@media (prefers-reduced-motion:no-preference){
+#hero .pl{opacity:0;transform:translateY(-46px)}
+#hero .br,#hero .bus{opacity:0}
+#hero.go .pl{animation:dock .7s cubic-bezier(.2,.9,.25,1) calc(var(--i)*.22s) forwards}
+#hero.go .br{animation:show .6s 1.7s forwards}
+/* continuous orchestration: the stack breathes apart and together, a wave climbs the layers, signals rise on the buses */
+#hero.live .lift{animation:breathe 7s ease-in-out infinite}
+#hero.live .glow{animation:wave 4.2s ease-in-out calc(var(--i)*.38s) infinite}
+#hero.live .ll{animation:cue 4.2s ease-in-out calc(var(--i)*.38s) infinite}
+#hero.live .bus{opacity:.9;animation:rise 1.4s linear calc(var(--j)*.3s) infinite}
+}
+@keyframes dock{to{opacity:1;transform:none}}
+@keyframes show{to{opacity:1}}
+@keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(calc(var(--i)*-5px))}}
+@keyframes wave{0%,100%{opacity:0}12%{opacity:.75}30%{opacity:0}}
+@keyframes cue{0%,100%{fill-opacity:.7}12%{fill-opacity:1;font-weight:800}30%{fill-opacity:.7}}
+@keyframes rise{to{stroke-dashoffset:-24}}
+</style>
+</body>
+</html>

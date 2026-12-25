@@ -1,0 +1,1 @@
+cairosvg>=2.7  # optional: PNG/PDF export (or use rsvg-convert)
