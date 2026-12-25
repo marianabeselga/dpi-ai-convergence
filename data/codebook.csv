@@ -1,0 +1,12 @@
+code,definition
+C1,Explicitly addresses the relationship between DPI and AI
+C2,"Sets out principles, components, or requirements of digital infrastructure relevant to AI"
+C3,"Addresses financing, implementation, or capacity-building related to DPI or AI infrastructure"
+C4,"Sets out proposals on governance, public interest, accountability, or the distribution of AI benefits"
+C5,Records the participation of relevant actors in shaping or promoting the international DPI–AI agenda
+dim_design / dim_investment / dim_governance,TRUE when the document treats the dimension substantively
+corpus_status = Main,"Meets at least one criterion, is produced by a selected actor, and falls within 2022–2026"
+corpus_status = Contextual,"Useful for context, method, or validation, but outside the analytical core"
+corpus_status = Borderline,"Hard case (e.g., a national document with transnational projection) requiring a decision rule"
+corpus_status = Gap,Relevant actor for which no suitable document was located
+verification_notes,"""Confirmado"" = existence, authorship, and date checked against the source; entries relying on secondary sources or with dates to confirm are flagged"

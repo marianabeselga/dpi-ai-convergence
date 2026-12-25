@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "From Digital Public Infrastructure (DPI) to the AI Stack: Replication materials"
+type: dataset
+authors:
+  - family-names: Beselga
+    given-names: Mariana
+date-released: 2026-12-26
+version: 1.0.0
+repository-code: "https://github.com/marianabeselga/dpi-ai-convergence"
+url: "https://marianabeselga.github.io/dpi-ai-convergence/"
+license: CC-BY-4.0
+abstract: >-
+  Document corpus (101 screened, 73 in the main corpus), coding, evidence matrix,
+  and replication code for the DPI–AI agenda-setting network (2022–26) analysed in
+  the article "From Digital Public Infrastructure (DPI) to the AI Stack: Reframing
+  the Political Economy of Digital Development".
+keywords:
+  - digital public infrastructure
+  - AI governance
+  - policy diffusion
+  - network analysis

@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2028" height="1474" viewBox="0 0 2028 1474">
+<defs>
+<marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3E1F6B"/></marker>
+<marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A8AB4"/></marker>
+</defs>
+<rect width="2028" height="1474" fill="#FFFFFF"/>
+<rect x="0" y="252" width="2028" height="190" fill="#FAF7FD"/>
+<rect x="0" y="642" width="2028" height="190" fill="#FAF7FD"/>
+<rect x="0" y="1042" width="2028" height="190" fill="#FAF7FD"/>
+<text x="24" y="162.0" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#6F6488">STATES AND THE EU</text>
+<line x1="24" y1="174.0" x2="240" y2="174.0" stroke="#E3DCEE" stroke-width="1"/>
+<text x="24" y="352.0" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#6F6488">ARENAS</text>
+<line x1="24" y1="364.0" x2="240" y2="364.0" stroke="#E3DCEE" stroke-width="1"/>
+<text x="24" y="542.0" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#6F6488">OTHER STATES</text>
+<line x1="24" y1="554.0" x2="240" y2="554.0" stroke="#E3DCEE" stroke-width="1"/>
+<text x="24" y="742.0" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#6F6488">KNOWLEDGE BROKERS</text>
+<line x1="24" y1="754.0" x2="240" y2="754.0" stroke="#E3DCEE" stroke-width="1"/>
+<text x="24" y="932.0" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#6F6488">STANDARDS AND</text>
+<text x="24" y="952.0" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#6F6488">NETWORKS</text>
+<line x1="24" y1="964.0" x2="240" y2="964.0" stroke="#E3DCEE" stroke-width="1"/>
+<text x="24" y="1142.0" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#6F6488">FUNDERS</text>
+<line x1="24" y1="1154.0" x2="240" y2="1154.0" stroke="#E3DCEE" stroke-width="1"/>
+<path d="M412.0,120 C412.0,64.72 900.0,64.72 900.0,120" fill="none" stroke="#A493C2" stroke-width="1.4" stroke-dasharray="1.5 4" stroke-linecap="round"/>
+<path d="M900.0,120 C900.0,79.36 1144.0,79.36 1144.0,120" fill="none" stroke="#A493C2" stroke-width="1.4" stroke-dasharray="1.5 4" stroke-linecap="round"/>
+<path d="M412.0,120 C412.0,6.159999999999997 1876.0,6.159999999999997 1876.0,120" fill="none" stroke="#A493C2" stroke-width="1.4" stroke-dasharray="1.5 4" stroke-linecap="round"/>
+<path d="M1606.0,500.0 L1606.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M656.0,700.0 L656.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M656.0,700.0 L656.0,691.0 Q656.0,682.0 665.0,682.0 L768.0,682.0 Q778.0,682.0 778.0,672.0 L778.0,414.0 Q778.0,404.0 788.0,404.0 L1352.0,404.0 Q1362.0,404.0 1362.0,394.0 L1362.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1144.0,700.0 L1144.0,691.0 Q1144.0,682.0 1153.0,682.0 L1256.0,682.0 Q1266.0,682.0 1266.0,672.0 L1266.0,423.0 Q1266.0,413.0 1276.0,413.0 L1378.0,413.0 Q1388.0,413.0 1388.0,403.0 L1388.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1144.0,774.0 L1144.0,782.0 Q1144.0,790.0 1152.0,790.0 L1243.0,790.0 Q1253.0,790.0 1253.0,800.0 L1253.0,900.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1388.0,574.0 L1388.0,590.0 Q1388.0,590.0 1388.0,590.0 L1388.0,590.0 Q1388.0,590.0 1388.0,590.0 L1388.0,870.0 Q1388.0,880.0 1378.0,880.0 L1289.0,880.0 Q1279.0,880.0 1279.0,890.0 L1279.0,900.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1632.0,700.0 L1632.0,691.0 Q1632.0,682.0 1623.0,682.0 L1520.0,682.0 Q1510.0,682.0 1510.0,672.0 L1510.0,432.0 Q1510.0,422.0 1520.0,422.0 L1622.0,422.0 Q1632.0,422.0 1632.0,412.0 L1632.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1632.0,774.0 L1632.0,900.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1632.0,700.0 L1632.0,691.0 Q1632.0,682.0 1623.0,682.0 L1520.0,682.0 Q1510.0,682.0 1510.0,672.0 L1510.0,441.0 Q1510.0,431.0 1500.0,431.0 L1424.0,431.0 Q1414.0,431.0 1414.0,421.0 L1414.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1876.0,700.0 L1876.0,691.0 Q1876.0,682.0 1867.0,682.0 L1764.0,682.0 Q1754.0,682.0 1754.0,672.0 L1754.0,450.0 Q1754.0,440.0 1744.0,440.0 L1668.0,440.0 Q1658.0,440.0 1658.0,430.0 L1658.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412.0,1100.0 L412.0,1091.0 Q412.0,1082.0 403.0,1082.0 L282.0,1082.0 Q272.0,1082.0 272.0,1072.0 L272.0,459.0 Q272.0,449.0 282.0,449.0 L428.0,449.0 Q438.0,449.0 438.0,439.0 L438.0,384.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M686.0,974.0 L686.0,1008.0 Q686.0,1018.0 696.0,1018.0 L1592.0,1018.0 Q1602.0,1018.0 1602.0,1008.0 L1602.0,974.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M686.0,1174.0 L686.0,1208.0 Q686.0,1218.0 676.0,1218.0 L392.0,1218.0 Q382.0,1218.0 382.0,1208.0 L382.0,1174.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M900.0,1100.0 L900.0,1047.0 Q900.0,1037.0 890.0,1037.0 L666.0,1037.0 Q656.0,1037.0 656.0,1027.0 L656.0,974.0" fill="none" stroke="#A79DBD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1645.0,1100.0 L1645.0,974.0" fill="none" stroke="#9A8AB4" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#aG)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412.0,900.0 L412.0,891.0 Q412.0,882.0 403.0,882.0 L274.0,882.0 Q264.0,882.0 264.0,872.0 L264.0,468.0 Q264.0,458.0 274.0,458.0 L402.0,458.0 Q412.0,458.0 412.0,448.0 L412.0,384.0" fill="none" stroke="#5B3A8E" stroke-width="2.1" stroke-dasharray="8 5" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412.0,194.0 L412.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412.0,194.0 L412.0,209.0 Q412.0,219.0 422.0,219.0 L607.0,219.0 Q617.0,219.0 617.0,229.0 L617.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M643.0,194.0 L643.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M900.0,194.0 L900.0,227.0 Q900.0,237.0 890.0,237.0 L679.0,237.0 Q669.0,237.0 669.0,247.0 L669.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M900.0,194.0 L900.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1144.0,194.0 L1144.0,245.0 Q1144.0,255.0 1134.0,255.0 L705.0,255.0 Q695.0,255.0 695.0,265.0 L695.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1388.0,194.0 L1388.0,254.0 Q1388.0,264.0 1378.0,264.0 L1032.0,264.0 Q1022.0,264.0 1022.0,274.0 L1022.0,470.0 Q1022.0,480.0 1012.0,480.0 L910.0,480.0 Q900.0,480.0 900.0,490.0 L900.0,500.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1388.0,194.0 L1388.0,263.0 Q1388.0,273.0 1398.0,273.0 L1609.0,273.0 Q1619.0,273.0 1619.0,283.0 L1619.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1645.0,194.0 L1645.0,310.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386.0,500.0 L386.0,384.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1144.0,500.0 L1144.0,384.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1876.0,500.0 L1876.0,384.0" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.0" y="120" width="224" height="74" fill="#E6DCF4" stroke="#3E1F6B" stroke-width="1.8" rx="9"/>
+<text x="412.0" y="152" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">India</text>
+<text x="412.0" y="176" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">G20 2023 · Delhi 2026</text>
+<rect x="544.0" y="120" width="224" height="74" fill="#E6DCF4" stroke="#3E1F6B" stroke-width="1.8" rx="9"/>
+<text x="656.0" y="152" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Indonesia</text>
+<text x="656.0" y="176" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">G20 2022 · ASEAN</text>
+<rect x="788.0" y="120" width="224" height="74" fill="#E6DCF4" stroke="#3E1F6B" stroke-width="1.8" rx="9"/>
+<text x="900.0" y="152" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Brazil</text>
+<text x="900.0" y="176" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">G20 2024 · BRICS 2025</text>
+<rect x="1032.0" y="120" width="224" height="74" fill="#E6DCF4" stroke="#3E1F6B" stroke-width="1.8" rx="9"/>
+<text x="1144.0" y="152" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">South Africa</text>
+<text x="1144.0" y="176" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">G20 2025</text>
+<rect x="1276.0" y="120" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="1388.0" y="152" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">China</text>
+<text x="1388.0" y="176" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">A/RES/78/311</text>
+<rect x="1520.0" y="120" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="1632.0" y="152" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">United States</text>
+<text x="1632.0" y="176" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">A/RES/78/265</text>
+<rect x="1764.0" y="120" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="1876.0" y="152" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">European Union</text>
+<text x="1876.0" y="176" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Global Gateway</text>
+<rect x="300.0" y="310" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="412.0" y="342" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">AI summits</text>
+<text x="412.0" y="366" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Paris 2025 · Delhi 2026</text>
+<rect x="544.0" y="310" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="656.0" y="342" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">G20</text>
+<text x="656.0" y="366" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">DEWG and AI Task Force</text>
+<rect x="788.0" y="310" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="900.0" y="342" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">BRICS</text>
+<text x="900.0" y="366" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Declaration 2025</text>
+<rect x="1032.0" y="310" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="1144.0" y="342" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">G7</text>
+<text x="1144.0" y="366" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">AI Hub, 2024</text>
+<rect x="1276.0" y="310" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="1388.0" y="342" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Global DPI Summit</text>
+<text x="1388.0" y="366" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Cairo · Cape Town</text>
+<rect x="1520.0" y="310" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="1632.0" y="342" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="600" fill="#24123F">UN General Assembly</text>
+<text x="1632.0" y="366" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Resolutions, GDC</text>
+<rect x="1764.0" y="310" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="1876.0" y="342" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="600" fill="#24123F">Hamburg Conference</text>
+<text x="1876.0" y="366" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Declaration 2025</text>
+<rect x="300.0" y="500" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="412.0" y="532" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">France</text>
+<text x="412.0" y="556" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Paris 2025</text>
+<rect x="788.0" y="500" width="224" height="74" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="9"/>
+<text x="900.0" y="532" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">WAICO</text>
+<text x="900.0" y="556" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">BR, ID, ZA; not India</text>
+<rect x="1032.0" y="500" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="1144.0" y="532" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Italy</text>
+<text x="1144.0" y="556" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">G7 2024</text>
+<rect x="1276.0" y="500" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="1388.0" y="532" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Estonia</text>
+<text x="1388.0" y="556" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">GovStack</text>
+<rect x="1520.0" y="500" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="1632.0" y="532" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Singapore</text>
+<text x="1632.0" y="556" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Digital FOSS</text>
+<rect x="1764.0" y="500" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="9"/>
+<text x="1876.0" y="532" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Germany</text>
+<text x="1876.0" y="556" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">BMZ</text>
+<rect x="544.0" y="700" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="656.0" y="732" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">UNDP</text>
+<text x="656.0" y="756" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">G20 knowledge partner</text>
+<rect x="1032.0" y="700" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="1144.0" y="732" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">World Bank</text>
+<text x="1144.0" y="756" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">WDR 2026, @A Billion</text>
+<rect x="1520.0" y="700" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="1632.0" y="732" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">UN (SG, ODET)</text>
+<text x="1632.0" y="756" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">A/80/817, safeguards</text>
+<rect x="1764.0" y="700" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="1876.0" y="732" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Scientific Panel</text>
+<text x="1876.0" y="756" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">UN, 2026</text>
+<rect x="300.0" y="900" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="412.0" y="932" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Public AI</text>
+<text x="412.0" y="956" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Mozilla and others</text>
+<rect x="544.0" y="900" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="656.0" y="932" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">DPGA</text>
+<text x="656.0" y="956" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">DPG Standard</text>
+<rect x="788.0" y="900" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="900.0" y="932" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Indian network</text>
+<text x="900.0" y="956" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">CDPI, People+ai</text>
+<rect x="1154.0" y="900" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="1266.0" y="932" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Agentic State</text>
+<text x="1266.0" y="956" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Vision paper</text>
+<rect x="1520.0" y="900" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" rx="37.0"/>
+<text x="1632.0" y="932" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">UNU Macau</text>
+<text x="1632.0" y="956" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">AI systems as DPGs</text>
+<rect x="300.0" y="1100" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" stroke-dasharray="5 3" rx="9"/>
+<text x="412.0" y="1132" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Current AI</text>
+<text x="412.0" y="1156" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Launched in Paris</text>
+<rect x="544.0" y="1100" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" stroke-dasharray="5 3" rx="9"/>
+<text x="656.0" y="1132" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Gates Foundation</text>
+<text x="656.0" y="1156" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">US$1bn for AI</text>
+<rect x="788.0" y="1100" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" stroke-dasharray="5 3" rx="9"/>
+<text x="900.0" y="1132" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="21" font-weight="600" fill="#24123F">Omidyar Network</text>
+<text x="900.0" y="1156" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">DPGA roadmap</text>
+<rect x="1520.0" y="1100" width="224" height="74" fill="#FFFFFF" stroke="#9A8AB4" stroke-width="1.2" stroke-dasharray="5 3" rx="9"/>
+<text x="1632.0" y="1132" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="17.5" font-weight="600" fill="#24123F">Asian Development Bank</text>
+<text x="1632.0" y="1156" text-anchor="middle" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16.5" fill="#6F6488">Commissioned UNU</text>
+<line x1="24" y1="1224" x2="1998" y2="1224" stroke="#E3DCEE" stroke-width="1"/>
+<text x="30" y="1248" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" fill="#6F6488">ACTORS</text>
+<text x="1350" y="1248" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" fill="#6F6488">TIES</text>
+<rect x="30" y="1270" width="36" height="20" fill="#E6DCF4" stroke="#3E1F6B" stroke-width="1.6" rx="4"/>
+<text x="80" y="1286" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Study country (G20 presidency)</text>
+<rect x="30" y="1306" width="36" height="20" fill="#FFF" stroke="#9A8AB4" stroke-width="1.2" rx="4"/>
+<text x="80" y="1322" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Other state or the EU</text>
+<rect x="30" y="1342" width="36" height="20" fill="#F3EEF9" stroke="#CDC1E0" stroke-width="1.2" rx="4"/>
+<text x="80" y="1358" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Arena: forum or summit</text>
+<rect x="690" y="1270" width="36" height="20" fill="#FFF" stroke="#9A8AB4" stroke-width="1.2" rx="8"/>
+<text x="740" y="1286" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Knowledge broker or standard-setter</text>
+<rect x="690" y="1306" width="36" height="20" fill="#FFF" stroke="#9A8AB4" stroke-width="1.2" stroke-dasharray="4 2" rx="4"/>
+<text x="740" y="1322" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Funder</text>
+<path d="M1350,1280 L1386,1280" fill="none" stroke="#3E1F6B" stroke-width="2.2" marker-end="url(#aP)"/>
+<text x="1400" y="1286" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Presidency, proposal, or host</text>
+<path d="M1350,1316 L1386,1316" fill="none" stroke="#5B3A8E" stroke-width="2.1" stroke-dasharray="8 5" marker-end="url(#aP)"/>
+<text x="1400" y="1322" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Frame taken up by an arena</text>
+<path d="M1350,1352 L1386,1352" fill="none" stroke="#A79DBD" stroke-width="1.9"/>
+<text x="1400" y="1358" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Partnership, standard, or convening</text>
+<path d="M1350,1388 L1386,1388" fill="none" stroke="#9A8AB4" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#aG)"/>
+<text x="1400" y="1394" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Funding</text>
+<path d="M1350,1424 L1386,1424" fill="none" stroke="#A493C2" stroke-width="1.4" stroke-dasharray="1.5 4" stroke-linecap="round"/>
+<text x="1400" y="1430" font-family="Inter, 'Source Sans 3', Arial, sans-serif" font-size="16" fill="#24123F">Troika or bilateral cooperation</text>
+</svg>
